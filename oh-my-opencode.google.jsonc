@@ -1,0 +1,60 @@
+{
+  "agents": {
+    "sisyphus": {
+      "model": "google/antigravity-claude-sonnet-4-5"
+    },
+    "oracle": {
+      "model": "google/antigravity-claude-opus-4-6-thinking",
+      "variant": "max"
+    },
+    "librarian": {
+      "model": "deepseek/deepseek-r1"
+    },
+    "explore": {
+      "model": "opencode/gpt-5-nano"
+    },
+    "multimodal-looker": {
+      "model": "google/gemini-3-flash"
+    },
+    "prometheus": {
+      "model": "google/antigravity-claude-opus-4-6-thinking",
+      "variant": "max"
+    },
+    "metis": {
+      "model": "google/antigravity-claude-opus-4-6-thinking",
+      "variant": "max"
+    },
+    "momus": {
+      "model": "google/antigravity-gemini-3-pro",
+      "variant": "high"
+    },
+    "atlas": {
+      "model": "google/antigravity-claude-sonnet-4-5"
+    }
+  },
+  "categories": {
+    "visual-engineering": {
+      "model": "google/gemini-3-pro"
+    },
+    "ultrabrain": {
+      "model": "google/antigravity-claude-opus-4-6-thinking",
+      "variant": "max"
+    },
+    "artistry": {
+      "model": "google/gemini-3-pro",
+      "variant": "max"
+    },
+    "quick": {
+      "model": "google/gemini-3-flash"
+    },
+    "unspecified-low": {
+      "model": "google/gemini-3-flash"
+    },
+    "unspecified-high": {
+      "model": "google/antigravity-claude-sonnet-4-5"
+    },
+    "writing": {
+      "model": "google/gemini-3-flash"
+    }
+  }
+}

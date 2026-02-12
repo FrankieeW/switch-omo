@@ -1,0 +1,60 @@
+{
+  "agents": {
+    "sisyphus": {
+      "model": "zai-cn-coding-plan/glm-5"
+    },
+    "oracle": {
+      "model": "zai-cn-coding-plan/glm-5",
+      "variant": "high"
+    },
+    "librarian": {
+      "model": "zai-cn-coding-plan/glm-5"
+    },
+    "explore": {
+      "model": "zai-cn-coding-plan/glm-4.7"
+    },
+    "multimodal-looker": {
+      "model": "google/gemini-3-flash"
+    },
+    "prometheus": {
+      "model": "zai-cn-coding-plan/glm-5",
+      "variant": "max"
+    },
+    "metis": {
+      "model": "zai-cn-coding-plan/glm-5",
+      "variant": "max"
+    },
+    "momus": {
+      "model": "zai-cn-coding-plan/glm-5",
+      "variant": "medium"
+    },
+    "atlas": {
+      "model": "zai-cn-coding-plan/glm-5"
+    }
+  },
+  "categories": {
+    "visual-engineering": {
+      "model": "google/gemini-3-pro"
+    },
+    "ultrabrain": {
+      "model": "zai-cn-coding-plan/glm-5",
+      "variant": "xhigh"
+    },
+    "artistry": {
+      "model": "google/gemini-3-pro",
+      "variant": "max"
+    },
+    "quick": {
+      "model": "zai-cn-coding-plan/glm-4.7"
+    },
+    "unspecified-low": {
+      "model": "zai-cn-coding-plan/glm-4.7"
+    },
+    "unspecified-high": {
+      "model": "zai-cn-coding-plan/glm-5"
+    },
+    "writing": {
+      "model": "zai-cn-coding-plan/glm-5"
+    }
+  }
+}
